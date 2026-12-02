@@ -1,9 +1,5 @@
 
-# PUJA ORGANICS - Founder Website
-# Search engine crawling instructions
-
 User-agent: *
 Allow: /
 
-# Sitemap location
-Sitemap: https://YOUR-SITE-URL/sitemap.xml
+Sitemap: https://erjaswanthpendlimarri.github.io/jaswanth-founder-website-v2/sitemap.xml
